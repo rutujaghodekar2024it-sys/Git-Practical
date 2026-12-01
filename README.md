@@ -1,4 +1,4 @@
-# Git-Practical
+# Git-Practical 1 
 Create a Git repository, make three commits with different file modifications, and display the commit history. 
 git --version
 
@@ -31,7 +31,6 @@ git log --oneline
 git branch -M main
 git remote add origin https://github.com/rutujaghodekar2024it-sys/Git-Three-Practical.git
 git remote -v
-git -c credential.helper= -c credential.username=rutujaghodekar2024it-sys push -u origin main
 Push the repository using PAT
 git -c credential.helper= -c credential.username=rutujaghodekar2024it-sys push -u origin main
 git status
